@@ -407,23 +407,172 @@ img {
   margin-bottom: 10px;
 }
 
-/* ---  responsive --- */
+/* ========== RESPONSIVE ========== */
+
+/* Tablet (≤1024px) */
 @media (max-width: 1024px) {
+  /* Container và khoảng cách */
+  .container {
+    width: 95%;
+    padding: 0 10px;
+  }
+
+  /* Services Grid */
   .services-grid {
     grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
   }
-}
 
-@media (max-width: 768px) {
-  .services-grid {
+  /* About Section */
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .about-image img {
+    max-width: 250px;
+  }
+
+  /* Info Grid */
+  .info-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
+
+  /* Footer */
+  .footer-layout {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
 }
 
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  /* General */
+  body {
+    font-size: 14px;
+  }
+
+  h2, .section-title, .about-text h2 {
+    font-size: 20px;
+  }
+
+  /* Menu chính */
+  #main-menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #main-menu li a {
+    padding: 8px 0;
+    font-size: 14px;
+  }
+
+  /* Hero Banner */
+  #hero-banner {
+    height: 50vh;
+    padding: 20px;
+    background-attachment: scroll;
+    text-align: center;
+    justify-content: center;
+  }
+
+  /* Services Grid */
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  /* Event Section */
+  .event-list {
+    flex-direction: column;
+    overflow-x: hidden;
+    gap: 15px;
+  }
+
+  .event-card img {
+    height: 150px;
+  }
+
+  /* About Section */
+  .about-content {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 200px;
+  }
+
+  /* Info Grid */
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  /* Footer */
+  .footer-layout {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  /* Filter Search */
+  .filter-container {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .filter-search,
+  .search-btn,
+  .filter-btn {
+    width: 100%;
+  }
+}
+
+/* Mobile nhỏ (≤480px) */
 @media (max-width: 480px) {
+  /* Giảm kích thước chữ */
+  body {
+    font-size: 13px;
+  }
+
+  h2, .section-title {
+    font-size: 18px;
+  }
+
+  /* Services Grid */
   .services-grid {
     grid-template-columns: 1fr;
+  }
+
+  /* Partner Grid */
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Brand Grid */
+  .brand-grid {
+    grid-template-columns: 1fr;
+    min-width: unset;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  /* Footer */
+  .footer-layout {
+    gap: 15px;
   }
 }
 
@@ -1066,25 +1215,6 @@ body {
 .btn-red-outline:hover {
   background: #e63946;
   color: #fff;
-}
-
-
-/* Responsive */
-@media (max-width: 768px) {
-  .about-content {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .about-image, 
-  .about-text {
-    flex: unset;
-    width: 100%;
-  }
-
-  .about-text {
-    padding: 20px;
-  }
 }
 
 /* footer section */
