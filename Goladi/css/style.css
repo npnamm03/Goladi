@@ -1385,3 +1385,16 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
+/* Chặn scroll ngang toàn bộ website */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Đảm bảo các phần tử không vượt chiều rộng */
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+
